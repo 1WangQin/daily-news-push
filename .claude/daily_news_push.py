@@ -22,7 +22,9 @@ if sys.platform == 'win32':
         pass
 
 # ====================== 配置 ======================
-PUSHPLUS_TOKEN = "6b94e3a683824935bf804949ba41c821"
+# 优先使用环境变量（GitHub Actions），否则用本地配置
+import os
+PUSHPLUS_TOKEN = os.environ.get("PUSHPLUS_TOKEN") or "6b94e3a683824935bf804949ba41c821"
 NEWS_PER_CAT = 3
 
 ssl_ctx = ssl.create_default_context()

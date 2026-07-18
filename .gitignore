@@ -1,0 +1,17 @@
+# Files to keep private
+AI Simulation Automation/
+*.py.bak
+*.xlsx
+*.lnk
+*.ico
+*.png
+*.bat
+*.ps1
+fix_shortcut.*
+material-library.json
+simulation_automation_gui.py
+report-output/
+assets/
+__pycache__/
+.claude/scheduled_tasks*
+.claude/push_payload.json
